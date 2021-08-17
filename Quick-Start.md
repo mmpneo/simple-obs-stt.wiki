@@ -1,6 +1,6 @@
 # Client
 * [Web client](https://mmpneo.github.io/simple-obs-stt/) - no setup required, just open and use
-* [Desktop application](https://github.com/mmpneo/simple-obs-stt/releases) - works offline (still requires connection for azure services)
+* [Desktop application](https://github.com/mmpneo/simple-obs-stt/releases) - can connect obs and app locally (still requires connection for azure services, fonts and images)
 
 ## 1. Press *host button* to open menu
 This menu contains all connection settings for speech-to-text, text-to-speech and networking
